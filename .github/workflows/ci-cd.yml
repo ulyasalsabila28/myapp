@@ -42,7 +42,7 @@ jobs:
         run: docker save -o image.tar $LOCAL_IMAGE
 
       - name: Scan kerentanan (Trivy)
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@master
         with:
           input: image.tar
           severity: CRITICAL,HIGH
